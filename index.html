@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategic Virtus Global LLC — SMS verification opt-in</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.1rem; margin: 2.5rem 0 .5rem; }
+  .sub { opacity: .7; margin: 0 0 2rem; }
+  form { border: 1px solid rgba(128,128,128,.35); border-radius: 12px; padding: 1.25rem; }
+  label { display: block; font-weight: 600; margin-bottom: .35rem; }
+  input[type=tel] { width: 100%; box-sizing: border-box; padding: .7rem .8rem; font-size: 1rem;
+                    border: 1px solid rgba(128,128,128,.5); border-radius: 8px; background: transparent; color: inherit; }
+  .consent { display: flex; gap: .6rem; margin: 1rem 0; font-size: .95rem; }
+  .consent input { margin-top: .3rem; }
+  button { margin-top: .5rem; padding: .7rem 1.2rem; font-size: 1rem; border-radius: 8px;
+           border: 1px solid rgba(128,128,128,.5); background: #111; color: #fff; cursor: pointer; }
+  .note { font-size: .85rem; opacity: .75; margin-top: .75rem; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1rem; font-size: .95rem; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+  footer { margin-top: 3rem; font-size: .85rem; opacity: .7; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Strategic Virtus Global LLC</h1>
+  <p class="sub">SMS verification for accounts we own</p>
+
+  <form action="#thanks" method="get">
+    <label for="phone">Mobile phone number</label>
+    <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+           placeholder="+1 (555) 123-4567" required>
+
+    <div class="consent">
+      <input id="consent" name="consent" type="checkbox" required>
+      <label for="consent" style="font-weight:400">
+        I agree to receive a one-time SMS verification code from
+        <strong>Strategic Virtus Global LLC</strong> at the number above.
+        Message frequency varies (one message per verification request).
+        Message and data rates may apply. Reply <strong>HELP</strong> for help,
+        <strong>STOP</strong> to cancel. Consent is not a condition of purchase.
+      </label>
+    </div>
+
+    <button type="submit">Send my verification code</button>
+    <p class="note">No marketing messages. The number is used only to deliver the verification code.</p>
+  </form>
+
+  <h2 id="brand">Brand details</h2>
+  <dl>
+    <dt>Legal name</dt><dd>Strategic Virtus Global LLC</dd>
+    <dt>EIN</dt><dd>32-0782061</dd>
+    <dt>Address</dt><dd>1207 Delaware Ave #3043, Wilmington, DE 19806, United States</dd>
+    <dt>Contact</dt><dd>aksinyanonna@gmail.com</dd>
+    <dt>Website</dt><dd>https://leadfatherio.github.io/jfarm-optin/</dd>
+    <dt>Use case</dt><dd>One-time verification codes for accounts operated by the company</dd>
+  </dl>
+
+  <h2>Messages you may receive</h2>
+  <p>“Strategic Virtus Global: Your verification code is 482913. Do not share it.
+     Reply STOP to opt out.”</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p>Mobile numbers submitted here are used solely to send the requested verification
+     code. They are not sold, rented or shared with third parties for marketing, and
+     are stored only for as long as needed to keep the account reachable. To have your
+     number removed, reply STOP or write to aksinyanonna@gmail.com.</p>
+
+  <h2 id="terms">Terms</h2>
+  <p>Message frequency varies. Message and data rates may apply. Reply HELP for help,
+     STOP to cancel. Carriers are not liable for delayed or undelivered messages.</p>
+
+  <footer id="thanks">© 2026 Strategic Virtus Global LLC</footer>
+</main>
+</body>
+</html>
